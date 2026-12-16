@@ -1683,6 +1683,27 @@
     "url_fonte": "https://comune.gualdo-tadino.pg.it/notizie/3589753/centro-storico-gualdo-tadino-via-ztl-estiva-1"
   },
   "geometry": null
+},
+
+{
+  "type": "Feature",
+  "properties": {
+    "tipo_elemento": "zona_ztl",
+    "comune": "Spello",
+    "nome": "ZTL centro storico - Zone A e B",
+    "id_ztl": "SPELLO_ZTL_01",
+    "attiva": true,
+    "settori": [
+      "Zona A",
+      "Zona B"
+    ],
+    "controllo": "Modalità di controllo e presenza di varchi elettronici da verificare",
+    "verificato": false,
+    "ordinanza": "Ordinanza n. 33 del 03/05/2005",
+    "fonte": "Comune di Spello - Permessi transito e sosta nelle zone A e B",
+    "url_fonte": "https://www.comune.spello.pg.it/documento_pubblico/permessi-transito-e-sosta/"
+  },
+  "geometry": null
 }
   ]
 }
