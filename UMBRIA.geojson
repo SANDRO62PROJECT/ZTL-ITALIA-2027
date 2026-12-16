@@ -307,6 +307,91 @@
         "stato_dato": "Posizione descritta; coordinate da acquisire"
       },
       "geometry": null
+    },
+    ,
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Amelia",
+        "tipo_elemento": "zona_ztl",
+        "nome": "ZTL centro storico",
+        "verificato": false,
+        "stato_dato": "ZTL segnalata in inventario regionale; perimetro, orari e varchi da verificare",
+        "fonte": "Urban Access Regulations",
+        "url_fonte": "https://urbanaccessregulations.eu/countries-mainmenu-147/italy-mainmenu-81/umbria"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Bevagna",
+        "tipo_elemento": "zona_ztl",
+        "nome": "ZTL centro storico",
+        "verificato": false,
+        "stato_dato": "ZTL segnalata in inventario regionale; perimetro, orari e varchi da verificare",
+        "fonte": "Urban Access Regulations",
+        "url_fonte": "https://urbanaccessregulations.eu/countries-mainmenu-147/italy-mainmenu-81/umbria"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Gubbio",
+        "tipo_elemento": "zona_ztl",
+        "nome": "ZTL centro storico",
+        "verificato": false,
+        "stato_dato": "Settori A e B segnalati; perimetro e disciplina attuale da verificare",
+        "fonte": "Urban Access Regulations",
+        "url_fonte": "https://urbanaccessregulations.eu/countries-mainmenu-147/italy-mainmenu-81/umbria"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Montefalco",
+        "tipo_elemento": "zona_ztl",
+        "nome": "ZTL centro storico",
+        "verificato": false,
+        "stato_dato": "ZTL segnalata in inventario regionale; perimetro, orari e varchi da verificare",
+        "fonte": "Urban Access Regulations",
+        "url_fonte": "https://urbanaccessregulations.eu/countries-mainmenu-147/italy-mainmenu-81/umbria"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Narni",
+        "tipo_elemento": "zona_ztl",
+        "nome": "ZTL centro storico",
+        "verificato": false,
+        "stato_dato": "ZTL segnalata in inventario regionale; perimetro, orari e varchi da verificare",
+        "fonte": "Urban Access Regulations",
+        "url_fonte": "https://urbanaccessregulations.eu/countries-mainmenu-147/italy-mainmenu-81/umbria"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Todi",
+        "tipo_elemento": "zona_ztl",
+        "nome": "ZTL centro storico",
+        "verificato": false,
+        "stato_dato": "ZTL documentata dal Comune; geometria e disciplina dettagliata da acquisire",
+        "fonte": "Comune di Todi",
+        "url_fonte": "https://comune.todi.pg.it/index.php/it/page/ztl-zona-a-traffico-limitato"
+      },
+      "geometry": null
     }
   ]
 }
