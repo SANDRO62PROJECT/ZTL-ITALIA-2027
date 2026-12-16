@@ -1444,6 +1444,158 @@
         "url_fonte": "https://www.comune.todi.pg.it/it/news/118529/varco-elettronico-in-viale-san-carlo-da-sabato-9-maggio",
         "data_verifica": "2026-12-16"
       }
+    },
+    
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Montefalco",
+        "tipo_elemento": "zona_ztl",
+        "nome": "ZTL centro storico",
+        "id_ztl": "MON_ZTL_01",
+        "attiva": true,
+        "controllo": "Elettronico",
+        "verificato": false,
+        "orari": "01/11-30/04: venerdì e prefestivi 19:00-23:00; festivi 12:00-14:00 e 19:00-23:00. 01/05-31/10: feriali 13:00-16:00 e 19:00-02:00; prefestivi e festivi 10:00-02:00",
+        "fonte": "Comune di Montefalco",
+        "url_fonte": "https://www.comune.montefalco.pg.it/novita/notizie/novita_26.html",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Montefalco",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Porta Sant'Agostino",
+        "id_varco": "MON_V01",
+        "id_ztl": "MON_ZTL_01",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "verificato": false,
+        "direzione": "Ingresso",
+        "fonte": "Comune di Montefalco",
+        "url_fonte": "https://www.comune.montefalco.pg.it/novita/notizie/novita_26.html",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Montefalco",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Porta della Rocca",
+        "id_varco": "MON_V02",
+        "id_ztl": "MON_ZTL_01",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "verificato": false,
+        "direzione": "Ingresso",
+        "fonte": "Comune di Montefalco",
+        "url_fonte": "https://www.comune.montefalco.pg.it/novita/notizie/novita_26.html",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Montefalco",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via Federico II",
+        "id_varco": "MON_V03",
+        "id_ztl": "MON_ZTL_01",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "verificato": false,
+        "direzione": "Ingresso",
+        "fonte": "Comune di Montefalco",
+        "url_fonte": "https://www.comune.montefalco.pg.it/novita/notizie/novita_26.html",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Narni",
+        "tipo_elemento": "zona_ztl",
+        "nome": "ZTL centro storico - settori 1 e 2",
+        "id_ztl": "NAR_ZTL_01",
+        "attiva": true,
+        "controllo": "Elettronico",
+        "verificato": false,
+        "orari": "Feriali 00:00-07:00 e 19:00-24:00; festivi 00:00-07:00 e 10:00-24:00",
+        "note": "ZTL 1 tra Piazza Garibaldi e Porta della Fiera; ZTL 2 a monte della SS3 Flaminia.",
+        "fonte": "Comune di Narni",
+        "url_fonte": "https://www.comune.narni.tr.it/servizi/autorizzazioni/richiesta-permesso-di-accesso-ad-area-ztl",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Narni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Arco del Duomo - Piazza Garibaldi",
+        "id_varco": "NAR_V01",
+        "id_ztl": "NAR_ZTL_01",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "verificato": false,
+        "direzione": "Ingresso",
+        "fonte": "Comune di Narni",
+        "url_fonte": "https://www.comune.narni.tr.it/servizi/autorizzazioni/richiesta-permesso-di-accesso-ad-area-ztl",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Narni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Porta della Fiera",
+        "id_varco": "NAR_V02",
+        "id_ztl": "NAR_ZTL_01",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "verificato": false,
+        "direzione": "Ingresso",
+        "fonte": "Comune di Narni",
+        "url_fonte": "https://www.comune.narni.tr.it/servizi/autorizzazioni/richiesta-permesso-di-accesso-ad-area-ztl",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Narni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via XX Settembre",
+        "id_varco": "NAR_V03",
+        "id_ztl": "NAR_ZTL_01",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "verificato": false,
+        "direzione": "Ingresso",
+        "fonte": "Comune di Narni",
+        "url_fonte": "https://www.comune.narni.tr.it/servizi/autorizzazioni/richiesta-permesso-di-accesso-ad-area-ztl",
+        "data_verifica": "2026-12-16"
+      }
     }
   ]
 }
