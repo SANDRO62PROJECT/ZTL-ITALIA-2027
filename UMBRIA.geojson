@@ -1380,6 +1380,70 @@
         "url_fonte": "https://www.ternireti.it/wp-content/uploads/2024/02/2024_ZTL_CARTA-DEI-SERVIZI.pdf",
         "data_verifica": "2026-12-16"
       }
+    },
+    
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Amelia",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Porta Romana - ingresso Via della Repubblica",
+        "id_varco": "AME_V01",
+        "id_ztl": "AME_ZTL_01",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "direzione": "Ingresso",
+        "orari": "Giorni feriali esclusa domenica: 10:00-12:00 e 16:00-18:00",
+        "verificato": false,
+        "note": "Ingresso al centro storico controllato mediante lettura targhe. Via Lama rimane accessibile senza limitazioni orarie.",
+        "fonte": "Comune di Amelia - Polizia Locale",
+        "url_fonte": "https://comune.amelia.tr.it/index.php/it/page/polizia-municipale-8",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Todi",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Viale della Consolazione - Tempio della Consolazione",
+        "id_varco": "TOD_V01",
+        "id_ztl": "TOD_ZTL_01",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "direzione": "Ingresso",
+        "orari": "Secondo fasce orarie e calendario ZTL comunale",
+        "verificato": false,
+        "note": "Varco elettronico principale attivato nel 2024.",
+        "fonte": "Comune di Todi",
+        "url_fonte": "https://www.comune.todi.pg.it/it/news/attivo-il-varco-elettronico-per-il-controllo-della-ztl-del-centro-storico",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Todi",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via San Carlo - salita di Simoncino",
+        "id_varco": "TOD_V02",
+        "id_ztl": "TOD_ZTL_01",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "direzione": "Ingresso",
+        "orari": "Periodo primaverile-estivo: sabato dalle 20:00 fino a domenica alle 24:00",
+        "verificato": false,
+        "note": "Secondo accesso al centro storico. Varco elettronico entrato in funzione il 9 maggio 2026.",
+        "fonte": "Comune di Todi",
+        "url_fonte": "https://www.comune.todi.pg.it/it/news/118529/varco-elettronico-in-viale-san-carlo-da-sabato-9-maggio",
+        "data_verifica": "2026-12-16"
+      }
     }
   ]
 }
