@@ -1727,6 +1727,23 @@
     "url_fonte": "https://bussola.s3.eu-west-1.amazonaws.com/808597/REGOLAMENTO-RILASCIO-AUTORIZZAZIONI-TRANSITO-Z.T.L.-E-SOSTA-IN-ZONE-RISERVATE-AI-RESIDENTI-CENTRO-STORICO.pdf"
   },
   "geometry": null
+},
+
+{
+  "type": "Feature",
+  "properties": {
+    "tipo_elemento": "zona_ztl",
+    "comune": "Passignano sul Trasimeno",
+    "nome": "ZTL centro urbano",
+    "id_ztl": "PASSIGNANO_ZTL_01",
+    "attiva": true,
+    "controllo": "Modalità di controllo e presenza di varchi elettronici da verificare",
+    "verificato": false,
+    "nota": "Il Comune conferma l'esistenza di zone a traffico limitato e rilascia permessi di accesso. Perimetro e orari non ancora individuati.",
+    "fonte": "Comune di Passignano sul Trasimeno - Servizio Permesso per ZTL",
+    "url_fonte": "https://www.comune.passignano-sul-trasimeno.pg.it/servizi/mobilita_e_trasporti/servizio_23.html"
+  },
+  "geometry": null
 }
   ]
 }
