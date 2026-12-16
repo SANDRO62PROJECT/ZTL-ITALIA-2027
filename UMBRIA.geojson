@@ -1596,6 +1596,64 @@
         "url_fonte": "https://www.comune.narni.tr.it/servizi/autorizzazioni/richiesta-permesso-di-accesso-ad-area-ztl",
         "data_verifica": "2026-12-16"
       }
+    },
+    
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Castiglione del Lago",
+        "tipo_elemento": "zona_ztl",
+        "nome": "ZTL centro storico - Porta Perugina",
+        "id_ztl": "CDL_ZTL_01",
+        "attiva": true,
+        "controllo": "Da verificare",
+        "verificato": false,
+        "orari": "01/04-30/09: tutti i giorni 00:00-24:00. 01/10-31/03: prefestivi dalle 14:00 fino alle 20:00 del giorno festivo successivo.",
+        "carico_scarico": "Feriali 05:00-10:00 e 15:00-16:30; festivi 08:00-10:00",
+        "note": "ZTL del centro storico istituita definitivamente con Ordinanza Sindacale n. 33 del 29/03/2024. Coordinate e varchi elettronici da verificare.",
+        "fonte": "Comune di Castiglione del Lago",
+        "url_fonte": "https://www.comune.castiglione-del-lago.pg.it/it/news/nuova-pavimentazione-riaperta-al-traffico-porta-perugina-dal-primo-aprile-entra-in-vigore-la-z-t-l",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Bevagna",
+        "tipo_elemento": "zona_ztl",
+        "nome": "ZTL centro storico",
+        "id_ztl": "BEV_ZTL_01",
+        "attiva": true,
+        "controllo": "Da verificare",
+        "verificato": false,
+        "orari": "Periodo invernale 01/10-30/04: prefestivi 17:00-22:00; festivi 10:00-22:00. Periodo estivo: consultare ordinanze comunali.",
+        "note": "Comprende Corso Giacomo Matteotti, Piazza Giuseppe Garibaldi, Via Gabriele Crescimbeni, Via del Cirone, Piazza del Cirone e Via Roma tra Porta Todi e Largo Gramsci.",
+        "fonte": "Comune di Bevagna - Polizia Locale",
+        "url_fonte": "https://www.comune.bevagna.pg.it/novita/avvisi/novita_66.html",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Bevagna",
+        "tipo_elemento": "area_pedonale",
+        "nome": "APU centro storico - Piazza Silvestri e vie limitrofe",
+        "id_ztl": "BEV_APU_01",
+        "attiva": true,
+        "verificato": false,
+        "orari": "01/05-30/09: feriali 18:00-01:00, prefestivi 12:00-01:00, festivi 10:00-01:00. 01/10-30/04: prefestivi 18:00-24:00, festivi 10:00-24:00.",
+        "note": "Comprende Corso Giacomo Matteotti tra Via San Nicolò e Piazza Filippo Silvestri, Via Gabriele Pagliochini, Corso Amendola e Largo Gramsci.",
+        "fonte": "Comune di Bevagna - Polizia Locale",
+        "url_fonte": "https://www.comune.bevagna.pg.it/novita/avvisi/novita_52.html",
+        "data_verifica": "2026-12-16"
+      }
     }
   ]
 }
