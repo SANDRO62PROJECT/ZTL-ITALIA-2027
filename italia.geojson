@@ -52,7 +52,7 @@
         "controllo": "Elettronico",
         "direzione": "Ingresso",
         "attivo": true,
-        "verificato": true,
+        "verificato": false,
         "orari": "00-24",
         "fonte": "Open Data Umbria - Comune di Bastia Umbra",
         "url_fonte": "https://dati.regione.umbria.it/dataset/ztl",
