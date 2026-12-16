@@ -6,8 +6,8 @@
       "type": "Feature",
       "properties": {
         "regione": "Umbria",
-        "tipo_elemento": "zona_ztl",
         "comune": "Bastia Umbra",
+        "tipo_elemento": "zona_ztl",
         "nome": "Area Pedonale Piazza Mazzini",
         "id_ztl": "ZTL_01P",
         "verificato": true,
@@ -21,33 +21,31 @@
       },
       "geometry": {
         "type": "Polygon",
-        "coordinates": [
-          [
-            [12.549763960288962, 43.067598740976827],
-            [12.549682126927802, 43.06756480993711],
-            [12.549622410691281, 43.067453322102914],
-            [12.549467590818814, 43.067459785171309],
-            [12.54941672143215, 43.0677053812651],
-            [12.549445473694179, 43.067706997025617],
-            [12.54937469889534, 43.067917045530145],
-            [12.549235361010117, 43.068117398817591],
-            [12.549078329425187, 43.0680915468173],
-            [12.549073906000263, 43.068125477565438],
-            [12.549343734920845, 43.068211112227232],
-            [12.549272960122003, 43.068385612677218],
-            [12.549564906167223, 43.068455089569959],
-            [12.549834735087808, 43.067624593184959],
-            [12.549763960288962, 43.067598740976827]
-          ]
-        ]
+        "coordinates": [[
+          [12.549763960288962, 43.067598740976827],
+          [12.549682126927802, 43.06756480993711],
+          [12.549622410691281, 43.067453322102914],
+          [12.549467590818814, 43.067459785171309],
+          [12.54941672143215, 43.0677053812651],
+          [12.549445473694179, 43.067706997025617],
+          [12.54937469889534, 43.067917045530145],
+          [12.549235361010117, 43.068117398817591],
+          [12.549078329425187, 43.0680915468173],
+          [12.549073906000263, 43.068125477565438],
+          [12.549343734920845, 43.068211112227232],
+          [12.549272960122003, 43.068385612677218],
+          [12.549564906167223, 43.068455089569959],
+          [12.549834735087808, 43.067624593184959],
+          [12.549763960288962, 43.067598740976827]
+        ]]
       }
     },
     {
       "type": "Feature",
       "properties": {
         "regione": "Umbria",
-        "tipo_elemento": "varco_ztl",
         "comune": "Bastia Umbra",
+        "tipo_elemento": "varco_ztl",
         "nome": "Varco A1 - Via Garibaldi",
         "id_varco": "V_01",
         "id_ztl": "ZTL_01P",
@@ -58,13 +56,257 @@
         "verificato": false,
         "orari": "00-24",
         "fonte": "Open Data Umbria - Comune di Bastia Umbra",
-        "url_fonte": "https://dati.regione.umbria.it/dataset/ztl",
-        "data_verifica": "2026-12-16"
+        "url_fonte": "https://dati.regione.umbria.it/dataset/ztl"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [12.548280454153874, 43.067951918898068]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Perugia",
+        "tipo_elemento": "zona_ztl",
+        "nome": "Centro storico - zone a traffico limitato",
+        "verificato": false,
+        "stato_dato": "Documentazione comunale individuata; geometria da acquisire",
+        "fonte": "Comune di Perugia",
+        "url_fonte": "https://www.comune.perugia.it/luogo/ztl-zone-a-traffico-limitato/"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Spoleto",
+        "tipo_elemento": "zona_ztl",
+        "nome": "ZTL A e ZTL A1",
+        "verificato": false,
+        "stato_dato": "Regolamento e orari 2026 individuati; geometrie da acquisire",
+        "fonte": "Comune di Spoleto",
+        "url_fonte": "https://comune.spoleto.pg.it/it/news/1990957"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "tipo_elemento": "zona_ztl",
+        "nome": "ZTL centro storico",
+        "verificato": false,
+        "stato_dato": "Regolamento e cartografia comunale individuati; geometria da acquisire",
+        "fonte": "Comune di Terni",
+        "url_fonte": "https://www.comune.terni.it/argomenti/ztl"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "localita": "Piediluco",
+        "tipo_elemento": "zona_ztl",
+        "nome": "ZTL Piediluco",
+        "verificato": false,
+        "orari": "Festivi e prefestivi dal 15 aprile al 30 settembre",
+        "controllo": "Un impianto elettronico di rilevazione accessi",
+        "stato_dato": "Perimetrazione ufficiale disponibile in PDF; geometria da acquisire",
+        "fonte": "Comune di Terni - Deliberazione C.C. 113 del 05/05/2021",
+        "url_fonte": "https://www.comune.terni.it/index.php/amministrazione/documenti-e-dati/atti-normativi/regolamento-ztl-piediluco"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Foligno",
+        "tipo_elemento": "zona_ztl",
+        "nome": "ZTL e Aree Pedonali Urbane del centro storico",
+        "verificato": false,
+        "stato_dato": "Varchi e orari pubblicati dal Comune; geometria da acquisire",
+        "fonte": "Comune di Foligno",
+        "url_fonte": "https://comune.foligno.pg.it/servizio/varchi-elettronici-zone-a-traffico-limitato-z-t-l-e-aree-pedonali-urbane-a-p-u/"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Foligno",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via XX Settembre - intersezione Corso Nuovo",
+        "verificato": false,
+        "orari": "Lun-Gio 18:30-24:00; Ven-Sab e prefestivi 18:30-01:00; Dom e festivi 12:00-24:00",
+        "fonte": "Comune di Foligno",
+        "stato_dato": "Indirizzo documentato; coordinate da acquisire"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Foligno",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via Garibaldi - intersezione Piazza Giacomini",
+        "verificato": false,
+        "orari": "Lun-Gio 20:00-24:00; Ven e prefestivi 20:00-01:00; Sab 19:30-01:00; Dom e festivi 13:00-24:00",
+        "fonte": "Comune di Foligno",
+        "stato_dato": "Indirizzo documentato; coordinate da acquisire"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Foligno",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via San Giovanni dell'Acqua - intersezione Via Isolabella",
+        "verificato": false,
+        "orari": "Lun-Gio 18:30-24:00; Ven-Sab e prefestivi 18:30-01:00; Dom e festivi 12:00-24:00",
+        "fonte": "Comune di Foligno",
+        "stato_dato": "Indirizzo documentato; coordinate da acquisire"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Foligno",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via Santa Caterina",
+        "verificato": false,
+        "orari": "00-24",
+        "fonte": "Comune di Foligno",
+        "stato_dato": "Indirizzo e orario documentati; coordinate da acquisire"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Città di Castello",
+        "tipo_elemento": "zona_ztl",
+        "nome": "ZTL 1, ZTL 2 e ZTL 3 - centro storico",
+        "verificato": false,
+        "stato_dato": "Tre aree e sette varchi documentati; geometrie da acquisire",
+        "fonte": "Comune di Città di Castello",
+        "url_fonte": "https://www.comune.cittadicastello.pg.it/area_letturaNotizia/637275/pagsistema.html"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Città di Castello",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Varco 1 - Via San Florido / Via Pomerio San Florido",
+        "verificato": false,
+        "zona": "ZTL 1",
+        "orari": "21:00-06:30 tutti i giorni",
+        "fonte": "Comune di Città di Castello",
+        "stato_dato": "Posizione descritta; coordinate da acquisire"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Città di Castello",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Varco 2 - Via San Florido / Via della Pendinella",
+        "verificato": false,
+        "zona": "ZTL 2",
+        "orari": "00-24",
+        "fonte": "Comune di Città di Castello",
+        "stato_dato": "Posizione descritta; coordinate da acquisire"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Città di Castello",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Varco 3 - Via Sant'Apollinare",
+        "verificato": false,
+        "zona": "ZTL 2",
+        "orari": "00-24",
+        "fonte": "Comune di Città di Castello",
+        "stato_dato": "Posizione descritta; coordinate da acquisire"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Città di Castello",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Varco 4 - Via Sant'Antonio",
+        "verificato": false,
+        "zona": "ZTL 2",
+        "orari": "00-24",
+        "fonte": "Comune di Città di Castello",
+        "stato_dato": "Posizione descritta; coordinate da acquisire"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Città di Castello",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Varco 5 - Via della Pendinella verso Piazza Gabriotti",
+        "verificato": false,
+        "zona": "ZTL 3",
+        "fonte": "Comune di Città di Castello",
+        "stato_dato": "Posizione descritta; coordinate da acquisire"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Città di Castello",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Varco 6 - Via del Popolo / Piazza Gabriotti",
+        "verificato": false,
+        "zona": "ZTL 3",
+        "fonte": "Comune di Città di Castello",
+        "stato_dato": "Posizione descritta; coordinate da acquisire"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Città di Castello",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Varco 7 - Corso Cavour / Piazza Fanti",
+        "verificato": false,
+        "zona": "ZTL 3",
+        "fonte": "Comune di Città di Castello",
+        "stato_dato": "Posizione descritta; coordinate da acquisire"
+      },
+      "geometry": null
     }
   ]
 }
