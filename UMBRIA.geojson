@@ -1704,6 +1704,29 @@
     "url_fonte": "https://www.comune.spello.pg.it/documento_pubblico/permessi-transito-e-sosta/"
   },
   "geometry": null
+},
+
+{
+  "type": "Feature",
+  "properties": {
+    "tipo_elemento": "zona_ztl",
+    "comune": "Nocera Umbra",
+    "nome": "ZTL centro storico",
+    "id_ztl": "NOCERA_ZTL_01",
+    "attiva": true,
+    "controllo": "Dissuasori mobili a scomparsa e accesso tramite telecomando per autorizzati",
+    "verificato": true,
+    "ordinanza": "Delibera G.C. n. 92 del 13/08/2020",
+    "regolamento": "Delibera C.C. n. 47 del 30/11/2020",
+    "settori": [
+      "Zona A",
+      "Zona B"
+    ],
+    "nota": "Perimetrazione dettagliata riportata nelle planimetrie comunali. Orari da verificare.",
+    "fonte": "Comune di Nocera Umbra - Regolamento autorizzazioni transito ZTL",
+    "url_fonte": "https://bussola.s3.eu-west-1.amazonaws.com/808597/REGOLAMENTO-RILASCIO-AUTORIZZAZIONI-TRANSITO-Z.T.L.-E-SOSTA-IN-ZONE-RISERVATE-AI-RESIDENTI-CENTRO-STORICO.pdf"
+  },
+  "geometry": null
 }
   ]
 }
