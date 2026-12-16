@@ -804,6 +804,582 @@
         "url_fonte": "https://www.comune.perugia.it/luogo/ztl-zone-a-traffico-limitato/",
         "data_verifica": "2026-12-16"
       }
+    },
+    
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Spoleto",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Viale Matteotti - Quadrivio",
+        "id_varco": "SPO_V01",
+        "id_ztl": "SPO_ZTL_A",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "orari": "ZTL A: feriali 06:00-20:30 nel periodo 04/05-13/09/2026; prefestivi e festivi chiusa h24",
+        "direzione": "Ingresso",
+        "verificato": false,
+        "fonte": "Comune di Spoleto",
+        "url_fonte": "https://www.comune.spoleto.pg.it/it/news/104945/gli-orari-di-accesso-alla-zona-a-traffico-limitato",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Spoleto",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Piazza San Domenico",
+        "id_varco": "SPO_V02",
+        "id_ztl": "SPO_ZTL_A",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "verificato": false,
+        "direzione": "Non specificata",
+        "fonte": "Comune di Spoleto",
+        "url_fonte": "https://www.comune.spoleto.pg.it/it/news/104945/gli-orari-di-accesso-alla-zona-a-traffico-limitato",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Spoleto",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Piazzetta Porta San Lorenzo",
+        "id_varco": "SPO_V03",
+        "id_ztl": "SPO_ZTL_A",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "verificato": false,
+        "direzione": "Non specificata",
+        "fonte": "Comune di Spoleto",
+        "url_fonte": "https://www.comune.spoleto.pg.it/it/news/104945/gli-orari-di-accesso-alla-zona-a-traffico-limitato",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Spoleto",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via Esterna delle Mura",
+        "id_varco": "SPO_V04",
+        "id_ztl": "SPO_ZTL_A",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "verificato": false,
+        "direzione": "Non specificata",
+        "fonte": "Comune di Spoleto",
+        "url_fonte": "https://www.comune.spoleto.pg.it/it/news/104945/gli-orari-di-accesso-alla-zona-a-traffico-limitato",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Spoleto",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via della Trattoria",
+        "id_varco": "SPO_V05",
+        "id_ztl": "SPO_ZTL_A1",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "orari": "00:00-24:00 tutti i giorni",
+        "verificato": false,
+        "direzione": "Ingresso",
+        "fonte": "Comune di Spoleto",
+        "url_fonte": "https://www.comune.spoleto.pg.it/it/news/104945/gli-orari-di-accesso-alla-zona-a-traffico-limitato",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Spoleto",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via Brignone - secondo tratto, Chiesa Sant'Ansano",
+        "id_varco": "SPO_V06",
+        "id_ztl": "SPO_ZTL_A1",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "orari": "00:00-24:00 tutti i giorni",
+        "verificato": false,
+        "direzione": "Ingresso",
+        "fonte": "Comune di Spoleto",
+        "url_fonte": "https://www.comune.spoleto.pg.it/it/news/104945/gli-orari-di-accesso-alla-zona-a-traffico-limitato",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Gubbio",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via Toschi Mosca",
+        "id_varco": "GUB_V01",
+        "id_ztl": "GUB_ZTL_A",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "orari": "Feriali 20:30-06:00; festivi 11:00-06:00 del giorno successivo",
+        "direzione": "Ingresso",
+        "verificato": false,
+        "note": "Sistema elettronico entrato in modalità sanzionatoria dal 19/04/2025.",
+        "fonte": "Comune di Gubbio",
+        "url_fonte": "https://www.comune.gubbio.pg.it/it/news/sistema-controllo-elettronico-accesso-alla-zona-traffico-limitato",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Gubbio",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via XX Settembre",
+        "id_varco": "GUB_V02",
+        "id_ztl": "GUB_ZTL_A",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "orari": "10:00-06:00 tutti i giorni",
+        "direzione": "Uscita",
+        "verificato": false,
+        "note": "Sistema elettronico entrato in modalità sanzionatoria dal 19/04/2025.",
+        "fonte": "Comune di Gubbio",
+        "url_fonte": "https://www.comune.gubbio.pg.it/it/news/sistema-controllo-elettronico-accesso-alla-zona-traffico-limitato",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via delle Portelle",
+        "id_varco": "TER_V01",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "orari": "Controllo non attivo 07:00-21:00",
+        "direzione": "Uscita",
+        "verificato": false,
+        "fonte": "Terni Reti - Carta dei Servizi ZTL",
+        "url_fonte": "https://www.ternireti.it/wp-content/uploads/2024/02/2024_ZTL_CARTA-DEI-SERVIZI.pdf",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via Corona",
+        "id_varco": "TER_V02",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "orari": "Controllo non attivo 07:00-21:00",
+        "direzione": "Ingresso",
+        "verificato": false,
+        "fonte": "Terni Reti - Carta dei Servizi ZTL",
+        "url_fonte": "https://www.ternireti.it/wp-content/uploads/2024/02/2024_ZTL_CARTA-DEI-SERVIZI.pdf",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via Carrara - ingresso",
+        "id_varco": "TER_V03",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "direzione": "Ingresso",
+        "verificato": false,
+        "fonte": "Terni Reti",
+        "url_fonte": "https://www.ternireti.it/wp-content/uploads/2024/02/2024_ZTL_CARTA-DEI-SERVIZI.pdf",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via Carrara - uscita",
+        "id_varco": "TER_V04",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "direzione": "Uscita",
+        "verificato": false,
+        "fonte": "Terni Reti",
+        "url_fonte": "https://www.ternireti.it/wp-content/uploads/2024/02/2024_ZTL_CARTA-DEI-SERVIZI.pdf",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via San Nicandro",
+        "id_varco": "TER_V05",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "direzione": "Ingresso",
+        "verificato": false,
+        "fonte": "Terni Reti",
+        "url_fonte": "https://www.ternireti.it/wp-content/uploads/2024/02/2024_ZTL_CARTA-DEI-SERVIZI.pdf",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via Garibaldi",
+        "id_varco": "TER_V06",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "direzione": "Uscita",
+        "verificato": false,
+        "fonte": "Terni Reti",
+        "url_fonte": "https://www.ternireti.it/wp-content/uploads/2024/02/2024_ZTL_CARTA-DEI-SERVIZI.pdf",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Piazza Europa",
+        "id_varco": "TER_V07",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "direzione": "Ingresso",
+        "verificato": false,
+        "fonte": "Terni Reti",
+        "url_fonte": "https://www.ternireti.it/wp-content/uploads/2024/02/2024_ZTL_CARTA-DEI-SERVIZI.pdf",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via Barbarasa",
+        "id_varco": "TER_V08",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "direzione": "Uscita",
+        "verificato": false,
+        "fonte": "Terni Reti",
+        "url_fonte": "https://www.ternireti.it/wp-content/uploads/2024/02/2024_ZTL_CARTA-DEI-SERVIZI.pdf",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via Roma",
+        "id_varco": "TER_V09",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "direzione": "Uscita",
+        "verificato": false,
+        "fonte": "Terni Reti",
+        "url_fonte": "https://www.ternireti.it/wp-content/uploads/2024/02/2024_ZTL_CARTA-DEI-SERVIZI.pdf",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via del Vescovado",
+        "id_varco": "TER_V10",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "direzione": "Ingresso",
+        "verificato": false,
+        "fonte": "Terni Reti",
+        "url_fonte": "https://www.ternireti.it/wp-content/uploads/2024/02/2024_ZTL_CARTA-DEI-SERVIZI.pdf",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Viale Porta Sant'Angelo",
+        "id_varco": "TER_V11",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "direzione": "Ingresso",
+        "verificato": false,
+        "fonte": "Terni Reti",
+        "url_fonte": "https://www.ternireti.it/wp-content/uploads/2024/02/2024_ZTL_CARTA-DEI-SERVIZI.pdf",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via Istria - ingresso",
+        "id_varco": "TER_V12",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "direzione": "Ingresso",
+        "verificato": false,
+        "fonte": "Terni Reti",
+        "url_fonte": "https://www.ternireti.it/wp-content/uploads/2024/02/2024_ZTL_CARTA-DEI-SERVIZI.pdf",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via Istria - uscita",
+        "id_varco": "TER_V13",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "direzione": "Uscita",
+        "verificato": false,
+        "fonte": "Terni Reti",
+        "url_fonte": "https://www.ternireti.it/wp-content/uploads/2024/02/2024_ZTL_CARTA-DEI-SERVIZI.pdf",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via Faustini",
+        "id_varco": "TER_V14",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "direzione": "Uscita",
+        "verificato": false,
+        "fonte": "Terni Reti",
+        "url_fonte": "https://www.ternireti.it/wp-content/uploads/2024/02/2024_ZTL_CARTA-DEI-SERVIZI.pdf",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via Camporeale",
+        "id_varco": "TER_V15",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "direzione": "Ingresso",
+        "verificato": false,
+        "fonte": "Terni Reti",
+        "url_fonte": "https://www.ternireti.it/wp-content/uploads/2024/02/2024_ZTL_CARTA-DEI-SERVIZI.pdf",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via Cassian Bon",
+        "id_varco": "TER_V16",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "direzione": "Ingresso",
+        "verificato": false,
+        "fonte": "Terni Reti",
+        "url_fonte": "https://www.ternireti.it/wp-content/uploads/2024/02/2024_ZTL_CARTA-DEI-SERVIZI.pdf",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Corso Vecchio",
+        "id_varco": "TER_AP01",
+        "tipo_accesso": "pedonale",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "verificato": false,
+        "fonte": "Terni Reti",
+        "url_fonte": "https://www.ternireti.it/wp-content/uploads/2024/02/2024_ZTL_CARTA-DEI-SERVIZI.pdf",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via del Comune Vecchio",
+        "id_varco": "TER_AP02",
+        "tipo_accesso": "pedonale",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "verificato": false,
+        "fonte": "Terni Reti",
+        "url_fonte": "https://www.ternireti.it/wp-content/uploads/2024/02/2024_ZTL_CARTA-DEI-SERVIZI.pdf",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Corso Tacito",
+        "id_varco": "TER_AP03",
+        "tipo_accesso": "pedonale",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "verificato": false,
+        "fonte": "Terni Reti",
+        "url_fonte": "https://www.ternireti.it/wp-content/uploads/2024/02/2024_ZTL_CARTA-DEI-SERVIZI.pdf",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Piazza della Repubblica",
+        "id_varco": "TER_AP04",
+        "tipo_accesso": "pedonale",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "verificato": false,
+        "fonte": "Terni Reti",
+        "url_fonte": "https://www.ternireti.it/wp-content/uploads/2024/02/2024_ZTL_CARTA-DEI-SERVIZI.pdf",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via Roma - accesso pedonale",
+        "id_varco": "TER_AP05",
+        "tipo_accesso": "pedonale",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "verificato": false,
+        "fonte": "Terni Reti",
+        "url_fonte": "https://www.ternireti.it/wp-content/uploads/2024/02/2024_ZTL_CARTA-DEI-SERVIZI.pdf",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Piazza Solferino",
+        "id_varco": "TER_AP06",
+        "tipo_accesso": "pedonale",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "verificato": false,
+        "fonte": "Terni Reti",
+        "url_fonte": "https://www.ternireti.it/wp-content/uploads/2024/02/2024_ZTL_CARTA-DEI-SERVIZI.pdf",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Terni",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Piazza Solferino - accesso pedonale",
+        "id_varco": "TER_AP07",
+        "tipo_accesso": "pedonale",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "verificato": false,
+        "fonte": "Terni Reti",
+        "url_fonte": "https://www.ternireti.it/wp-content/uploads/2024/02/2024_ZTL_CARTA-DEI-SERVIZI.pdf",
+        "data_verifica": "2026-12-16"
+      }
     }
   ]
 }
