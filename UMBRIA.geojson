@@ -1654,6 +1654,35 @@
         "url_fonte": "https://www.comune.bevagna.pg.it/novita/avvisi/novita_52.html",
         "data_verifica": "2026-12-16"
       }
-    }
+    },
+
+{
+  "type": "Feature",
+  "properties": {
+    "tipo_elemento": "zona_ztl",
+    "comune": "Gualdo Tadino",
+    "nome": "ZTL centro storico",
+    "id_ztl": "GUALDO_ZTL_01",
+    "attiva": true,
+    "controllo": "Sistema di segnalazione luminosa ai varchi; controllo elettronico sanzionatorio da verificare",
+    "verificato": false,
+    "strade_interessate": [
+      "Corso Italia",
+      "Corso Piave",
+      "Piazza Martiri della Libertà",
+      "Via Franco Storelli",
+      "Via Nucci",
+      "Via del Filosofo",
+      "Piazza XX Settembre"
+    ],
+    "orari_stagionali": {
+      "periodo": "01/06/2026 - 27/09/2026",
+      "nota": "Disciplina temporanea estiva prevista dall'Ordinanza n. 51 del 26/05/2026. Orari non considerati validi dopo la scadenza."
+    },
+    "fonte": "Comune di Gualdo Tadino - Ordinanza n. 51 del 26/05/2026",
+    "url_fonte": "https://comune.gualdo-tadino.pg.it/notizie/3589753/centro-storico-gualdo-tadino-via-ztl-estiva-1"
+  },
+  "geometry": null
+}
   ]
 }
