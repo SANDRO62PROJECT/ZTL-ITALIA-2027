@@ -677,6 +677,133 @@
         "url_fonte": "https://www.comune.orvieto.tr.it/uffici-e-servizi/polizia-locale-e-mobilita/zone-a-traffico-limitato/",
         "data_verifica": "2026-12-16"
       }
+    },
+    
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Perugia",
+        "tipo_elemento": "zona_ztl",
+        "nome": "ZTL Via del Roscetto",
+        "id_ztl": "PER_ZTL_ROSCETTO",
+        "attiva": true,
+        "verificato": false,
+        "orari": "Accesso consentito 16:00-20:00; vietato 20:00-16:00 del giorno successivo",
+        "note": "Orari pubblicati dal Comune. Perimetro e posizione degli accessi da acquisire.",
+        "fonte": "Comune di Perugia",
+        "url_fonte": "https://www.comune.perugia.it/luogo/ztl-zone-a-traffico-limitato/",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Perugia",
+        "tipo_elemento": "zona_ztl",
+        "nome": "ZTL Corso Bersaglieri",
+        "id_ztl": "PER_ZTL_BERSAGLIERI",
+        "attiva": true,
+        "verificato": false,
+        "orari": "Feriali: accesso consentito 21:00-14:00 del giorno successivo; festivi: chiusa 00:00-24:00",
+        "note": "Orari pubblicati dal Comune.",
+        "fonte": "Comune di Perugia",
+        "url_fonte": "https://www.comune.perugia.it/luogo/ztl-zone-a-traffico-limitato/",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Perugia",
+        "tipo_elemento": "zona_ztl",
+        "nome": "ZTL Corso Garibaldi",
+        "id_ztl": "PER_ZTL_GARIBALDI",
+        "attiva": true,
+        "verificato": false,
+        "orari": "Feriali: accesso consentito 13:00-24:00; festivi: accesso consentito 07:00-24:00",
+        "note": "Accesso vietato negli orari complementari.",
+        "fonte": "Comune di Perugia",
+        "url_fonte": "https://www.comune.perugia.it/luogo/ztl-zone-a-traffico-limitato/",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Perugia",
+        "tipo_elemento": "zona_ztl",
+        "nome": "ZTL Centro Storico - accessi controllati",
+        "id_ztl": "PER_ZTL_CENTRO",
+        "attiva": true,
+        "verificato": false,
+        "orari": "Lunedì-venerdì: accesso vietato 00:00-13:00; sabato e festivi: vietato 00:00-07:00",
+        "note": "Accessi indicati dal Comune: Via Fanti, Via del Parione, Via Bonazzi, Via Baglioni, Via della Sposa, Via Battisti, Via San Sebastiano, Via Appia, Via Solitaria e Via Campo Battaglia.",
+        "fonte": "Comune di Perugia",
+        "url_fonte": "https://www.comune.perugia.it/luogo/ztl-zone-a-traffico-limitato/",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Perugia",
+        "tipo_elemento": "zona_ztl",
+        "nome": "Area pedonale Via dei Priori - Piazzetta Santo Stefano",
+        "id_ztl": "PER_APU_PRIORI",
+        "attiva": true,
+        "verificato": false,
+        "orari": "Divieto di transito e sosta 00:00-24:00 tutti i giorni",
+        "note": "Tratto compreso fra Via della Stella e il civico 82.",
+        "fonte": "Comune di Perugia",
+        "url_fonte": "https://www.comune.perugia.it/luogo/ztl-zone-a-traffico-limitato/",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Perugia",
+        "tipo_elemento": "zona_ztl",
+        "nome": "Area pedonale Viale Indipendenza e Corso Cavour",
+        "id_ztl": "PER_APU_INDIPENDENZA",
+        "attiva": true,
+        "verificato": false,
+        "orari": "Divieto di transito e sosta 00:00-24:00 tutti i giorni",
+        "note": "Tratti indicati dal Comune: Viale Indipendenza fra Via Masi e Corso Cavour; Corso Cavour fra Viale Indipendenza e Via XIV Settembre, ingresso da Via Masi.",
+        "fonte": "Comune di Perugia",
+        "url_fonte": "https://www.comune.perugia.it/luogo/ztl-zone-a-traffico-limitato/",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Perugia",
+        "tipo_elemento": "zona_ztl",
+        "nome": "Area pedonale Via Bontempi",
+        "id_ztl": "PER_APU_BONTEMPI",
+        "attiva": true,
+        "verificato": false,
+        "orari": "Divieto di transito e sosta 00:00-24:00 tutti i giorni",
+        "note": "Comprende Via Bontempi e le vie interne ad essa.",
+        "fonte": "Comune di Perugia",
+        "url_fonte": "https://www.comune.perugia.it/luogo/ztl-zone-a-traffico-limitato/",
+        "data_verifica": "2026-12-16"
+      }
     }
   ]
 }
