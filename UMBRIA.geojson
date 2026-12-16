@@ -308,7 +308,7 @@
       },
       "geometry": null
     },
-    ,
+    
     {
       "type": "Feature",
       "properties": {
@@ -459,6 +459,224 @@
         "url_fonte": "https://comune.umbertide.pg.it/notizie/3566252/ztl-piazza-matteotti"
       },
       "geometry": null
+    },
+    
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Assisi",
+        "tipo_elemento": "zona_ztl",
+        "nome": "ZTL centro storico",
+        "id_ztl": "ASS_ZTL_01",
+        "attiva": true,
+        "controllo": "Elettronico",
+        "verificato": false,
+        "orari": "Consultare ordinanze comunali vigenti",
+        "note": "Centro storico controllato da cinque varchi elettronici. Perimetro e orari da acquisire e verificare.",
+        "fonte": "Comune di Assisi",
+        "url_fonte": "https://www.comune.assisi.pg.it/novita/comunicati_stampa/novita_298.html",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Assisi",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Porta San Giacomo",
+        "id_varco": "ASS_V01",
+        "id_ztl": "ASS_ZTL_01",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "direzione": "Non specificata",
+        "verificato": false,
+        "note": "Posizione del varco documentata; coordinate da verificare.",
+        "fonte": "Comune di Assisi - comunicazione sui varchi elettronici",
+        "url_fonte": "https://www.ansa.it/umbria/notizie/vivi_assisi_cuore_dell_umbria/2026/01/09/dal-15-gennaio-cinque-varchi-elettronici-per-il-centro-storico-di-assisi_af279c0f-3f44-4bd9-8a40-aced61628d5a.html",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Assisi",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Largo Properzio",
+        "id_varco": "ASS_V02",
+        "id_ztl": "ASS_ZTL_01",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "direzione": "Non specificata",
+        "verificato": false,
+        "note": "Coordinate da verificare.",
+        "fonte": "Comune di Assisi - comunicazione sui varchi elettronici",
+        "url_fonte": "https://www.ansa.it/umbria/notizie/vivi_assisi_cuore_dell_umbria/2026/01/09/dal-15-gennaio-cinque-varchi-elettronici-per-il-centro-storico-di-assisi_af279c0f-3f44-4bd9-8a40-aced61628d5a.html",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Assisi",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via Porta Perlici",
+        "id_varco": "ASS_V03",
+        "id_ztl": "ASS_ZTL_01",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "direzione": "Non specificata",
+        "verificato": false,
+        "note": "Coordinate da verificare.",
+        "fonte": "Comune di Assisi - comunicazione sui varchi elettronici",
+        "url_fonte": "https://www.ansa.it/umbria/notizie/vivi_assisi_cuore_dell_umbria/2026/01/09/dal-15-gennaio-cinque-varchi-elettronici-per-il-centro-storico-di-assisi_af279c0f-3f44-4bd9-8a40-aced61628d5a.html",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Assisi",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via Marconi - parcheggio Giovanni Paolo II",
+        "id_varco": "ASS_V04",
+        "id_ztl": "ASS_ZTL_01",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "direzione": "Non specificata",
+        "verificato": false,
+        "note": "Coordinate da verificare.",
+        "fonte": "Comune di Assisi - comunicazione sui varchi elettronici",
+        "url_fonte": "https://www.ansa.it/umbria/notizie/vivi_assisi_cuore_dell_umbria/2026/01/09/dal-15-gennaio-cinque-varchi-elettronici-per-il-centro-storico-di-assisi_af279c0f-3f44-4bd9-8a40-aced61628d5a.html",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Assisi",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Via del Turrione",
+        "id_varco": "ASS_V05",
+        "id_ztl": "ASS_ZTL_01",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "direzione": "Non specificata",
+        "verificato": false,
+        "note": "Coordinate da verificare.",
+        "fonte": "Comune di Assisi - comunicazione sui varchi elettronici",
+        "url_fonte": "https://www.ansa.it/umbria/notizie/vivi_assisi_cuore_dell_umbria/2026/01/09/dal-15-gennaio-cinque-varchi-elettronici-per-il-centro-storico-di-assisi_af279c0f-3f44-4bd9-8a40-aced61628d5a.html",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Orvieto",
+        "tipo_elemento": "zona_ztl",
+        "nome": "ZTL centro storico - settori 1, 2, 3 e 4",
+        "id_ztl": "ORV_ZTL_01",
+        "attiva": true,
+        "controllo": "Elettronico",
+        "verificato": false,
+        "note": "Quattro settori controllati da quattro varchi elettronici. Geometrie dei settori da acquisire.",
+        "fonte": "Comune di Orvieto - Disciplinare funzionamento ZTL",
+        "url_fonte": "https://www.comune.orvieto.tr.it/uffici-e-servizi/polizia-locale-e-mobilita/zone-a-traffico-limitato/",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Orvieto",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Corso Cavour - ingresso da Piazza Cahen",
+        "id_varco": "ORV_V01",
+        "id_ztl": "ORV_ZTL_01",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "orari": "01/04-30/09 tutti i giorni 10:00-16:00 e 17:00-22:30; 01/10-31/03 festivi e Umbria Jazz Winter negli stessi orari",
+        "direzione": "Ingresso",
+        "verificato": false,
+        "fonte": "Comune di Orvieto",
+        "url_fonte": "https://www.comune.orvieto.tr.it/uffici-e-servizi/polizia-locale-e-mobilita/zone-a-traffico-limitato/",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Orvieto",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Corso Cavour - Teatro Mancinelli",
+        "id_varco": "ORV_V02",
+        "id_ztl": "ORV_ZTL_01",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "orari": "00:00-24:00 tutti i giorni",
+        "direzione": "Non specificata",
+        "verificato": false,
+        "fonte": "Comune di Orvieto",
+        "url_fonte": "https://www.comune.orvieto.tr.it/uffici-e-servizi/polizia-locale-e-mobilita/zone-a-traffico-limitato/",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Orvieto",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Corso Cavour - Piazza della Repubblica",
+        "id_varco": "ORV_V03",
+        "id_ztl": "ORV_ZTL_01",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "orari": "00:00-24:00 tutti i giorni",
+        "direzione": "Uscita",
+        "verificato": false,
+        "fonte": "Comune di Orvieto",
+        "url_fonte": "https://www.comune.orvieto.tr.it/uffici-e-servizi/polizia-locale-e-mobilita/zone-a-traffico-limitato/",
+        "data_verifica": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": null,
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Orvieto",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Piazza Febei - inizio Via Maitani",
+        "id_varco": "ORV_V04",
+        "id_ztl": "ORV_ZTL_01",
+        "controllo": "Elettronico",
+        "attivo": true,
+        "orari": "00:00-07:30 e 09:30-24:00 tutti i giorni",
+        "direzione": "Non specificata",
+        "verificato": false,
+        "fonte": "Comune di Orvieto",
+        "url_fonte": "https://www.comune.orvieto.tr.it/uffici-e-servizi/polizia-locale-e-mobilita/zone-a-traffico-limitato/",
+        "data_verifica": "2026-12-16"
+      }
     }
   ]
 }
