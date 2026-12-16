@@ -392,6 +392,73 @@
         "url_fonte": "https://comune.todi.pg.it/index.php/it/page/ztl-zona-a-traffico-limitato"
       },
       "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Attigliano",
+        "tipo_elemento": "zona_ztl",
+        "nome": "ZTL centro storico",
+        "verificato": false,
+        "attiva": true,
+        "controllo": "Elettronico",
+        "orari": "00-24",
+        "atto": "Delibere G.C. 48 e 56 del 2026",
+        "stato_dato": "ZTL attivata; geometria da acquisire",
+        "fonte": "Comune di Attigliano",
+        "url_fonte": "https://attigliano.halleyweb.it/zf/index.php/atti-amministrativi/delibere"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Attigliano",
+        "tipo_elemento": "varco_ztl",
+        "nome": "Varco Via Roma - presso Casa Comunale",
+        "id_varco": "ATT_V01",
+        "direzione": "Ingresso",
+        "controllo": "Elettronico",
+        "verificato": false,
+        "stato_dato": "Indirizzo documentato; coordinate da acquisire",
+        "fonte": "Documentazione ZTL Attigliano"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Castiglione del Lago",
+        "tipo_elemento": "zona_ztl",
+        "nome": "ZTL centro storico - Porta Perugina",
+        "verificato": false,
+        "attiva": true,
+        "orari_estivi": "01 aprile - 30 settembre: 00-24 tutti i giorni",
+        "orari_invernali": "01 ottobre - 31 marzo: prefestivi dalle 14 al giorno festivo successivo alle 20",
+        "carico_scarico": "Feriali 05-10 e 15-16:30; festivi 08-10",
+        "stato_dato": "Disciplina comunale documentata; geometria da acquisire",
+        "fonte": "Comune di Castiglione del Lago",
+        "url_fonte": "https://www.comune.castiglione-del-lago.pg.it/it/news/nuova-pavimentazione-riaperta-al-traffico-porta-perugina-dal-primo-aprile-entra-in-vigore-la-z-t-l"
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "comune": "Umbertide",
+        "tipo_elemento": "progetto_ztl",
+        "nome": "Piazza Matteotti",
+        "verificato": false,
+        "attiva": false,
+        "stato_dato": "Progetto presentato il 17 aprile 2026; installazione prevista nei mesi successivi, attivazione da verificare",
+        "fonte": "Comune di Umbertide",
+        "url_fonte": "https://comune.umbertide.pg.it/notizie/3566252/ztl-piazza-matteotti"
+      },
+      "geometry": null
     }
   ]
 }
