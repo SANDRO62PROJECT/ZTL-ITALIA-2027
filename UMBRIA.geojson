@@ -1,5 +1,70 @@
 {
   "type": "FeatureCollection",
   "name": "UMBRIA",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "tipo_elemento": "zona_ztl",
+        "comune": "Bastia Umbra",
+        "nome": "Area Pedonale Piazza Mazzini",
+        "id_ztl": "ZTL_01P",
+        "verificato": true,
+        "Attiva": true,
+        "orari": "00-24",
+        "data_inizio": "2025-03-26",
+        "atto": "Delibera G.C.73/2026",
+        "fonte": "Open Data Umbria - Comune di Bastia Umbra",
+        "url_fonte": "https://dati.regione.umbria.it/dataset/ztl",
+        "data_verifica": "2026-12-16"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [12.549763960288962, 43.067598740976827],
+            [12.549682126927802, 43.06756480993711],
+            [12.549622410691281, 43.067453322102914],
+            [12.549467590818814, 43.067459785171309],
+            [12.54941672143215, 43.0677053812651],
+            [12.549445473694179, 43.067706997025617],
+            [12.54937469889534, 43.067917045530145],
+            [12.549235361010117, 43.068117398817591],
+            [12.549078329425187, 43.0680915468173],
+            [12.549073906000263, 43.068125477565438],
+            [12.549343734920845, 43.068211112227232],
+            [12.549272960122003, 43.068385612677218],
+            [12.549564906167223, 43.068455089569959],
+            [12.549834735087808, 43.067624593184959],
+            [12.549763960288962, 43.067598740976827]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "regione": "Umbria",
+        "tipo_elemento": "varco_ztl",
+        "comune": "Bastia Umbra",
+        "nome": "Varco A1 - Via Garibaldi",
+        "id_varco": "V_01",
+        "id_ztl": "ZTL_01P",
+        "tipo": "Ingresso",
+        "controllo": "Elettronico",
+        "direzione": "Ingresso",
+        "attivo": true,
+        "verificato": false,
+        "orari": "00-24",
+        "fonte": "Open Data Umbria - Comune di Bastia Umbra",
+        "url_fonte": "https://dati.regione.umbria.it/dataset/ztl",
+        "data_verifica": "2026-12-16"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [12.548280454153874, 43.067951918898068]
+      }
+    }
+  ]
 }
