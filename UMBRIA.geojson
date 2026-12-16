@@ -1744,6 +1744,23 @@
     "url_fonte": "https://www.comune.passignano-sul-trasimeno.pg.it/servizi/mobilita_e_trasporti/servizio_23.html"
   },
   "geometry": null
+},
+
+{
+  "type": "Feature",
+  "properties": {
+    "tipo_elemento": "area_pedonale",
+    "comune": "Norcia",
+    "nome": "APU centro storico",
+    "id_ztl": "NORCIA_APU_01",
+    "attiva": null,
+    "controllo": "Varchi con segnaletica verticale; controllo elettronico da verificare",
+    "verificato": false,
+    "nota": "Determina n. 75 del 26/06/2026 relativa all'acquisto della segnaletica per i varchi dell'Area Pedonale Urbana.",
+    "fonte": "Comune di Norcia - Determina n. 75 del 26/06/2026",
+    "url_fonte": "https://www.comune.norcia.pg.it/c054035/zf/index.php/atti-amministrativi/determine/dettaglio/atto/G9XpBeUTEST0-A"
+  },
+  "geometry": null
 }
   ]
 }
